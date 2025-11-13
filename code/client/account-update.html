@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Update Account - Learn with Stripe</title>
+    <meta name="description" content="Update your account at Learn with Stripe" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/assets/css/normalize.css" />
+    <link rel="stylesheet" href="/assets/css/global.css" />
+    <script src="https://js.stripe.com/v3/"></script>
+    <script src="/utils.js" defer></script>
+    <script src="/account.js" defer></script>
+  </head>
+  <body>
+    <div class="sr-root">
+      <div class="sr-main">
+        <header class="sr-header">
+          <div class="sr-header__logo"></div>
+        </header>
+        <div class="sr-payment-summary payment-view">
+          <h1 class="order-amount">Account Update</h1>
+          <h4>Update your information below</h4>
+          <div class="sr-legal-terms">
+            <p>
+              You can edit your information below. If you submit new card information, your existing card will be replaced.
+            </p>
+          </div>
+          <div id="account-information">
+            <h4>Current Information</h4>
+            <div>Email: <span id="billing-email"></span></div>
+            <div>Card last 4: <span id="card-last4"></span></div>
+            <div>Card expiration: <span id="card-exp-month"></span>/<span id="card-exp-year"></span></div>
+            <div>Card type: <span id="card-brand"></span></div>
+          </div>
+        </div>
+        <div class="sr-payment-form payment-view">
+          <form id="account-update-form">
+            <div class="sr-form-row">
+              <label>
+                Name
+                <input type="text" id="name" placeholder="Name" />
+              </label>
+            </div>
+            <div class="sr-form-row">
+              <label>
+                Email
+                <input type="email" id="email" placeholder="Email" />
+              </label>
+            </div>
+            <div id="customer-exists-error" style="display: none; background-color: #fa755a; border-radius: 4px; padding: 12px; text-align: center; font-size: 14px; margin-bottom: 20px;">
+              <span>Customer email already exists!</span>
+            </div>
+            <div class="sr-form-row">
+              <button id="checkout-btn">Use a new card</button>
+            </div>
+          </form>
+          <div class="sr-form-row payment-card-input" style="display: none;">
+            <label>
+              Card
+              <div id="payment-element" class="payment-element"></div>
+            </label>
+          </div>
+          <button id="submit" style="display: none;">Update Account</button>
+          <div class="sr-result hidden">
+            <p>Account update completed<br /></p>
+          </div>
+          <div id="error-message" class="sr-field-error"></div>
+        </div>
+        <div class="sr-payment-summary hidden completed-view">
+          <h1>Your account has been updated</h1>
+        </div>
+      </div>
+
+      <div class="sr-content">
+        <div class="pasha-image-stack">
+          <img
+            src="https://picsum.photos/280/320?random=1"
+            width="140"
+            height="160"
+          />
+          <img
+            src="https://picsum.photos/280/320?random=2"
+            width="140"
+            height="160"
+          />
+          <img
+            src="https://picsum.photos/280/320?random=3"
+            width="140"
+            height="160"
+          />
+          <img
+            src="https://picsum.photos/280/320?random=4"
+            width="140"
+            height="160"
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

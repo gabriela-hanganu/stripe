@@ -1,0 +1,3 @@
+On behalf of the Stripe Training & Certification team, congratulations on finishing `pay_challenge`!  It may take us a little while to deliver your credential, but no more action is required -- you just became a Stripe Certified Professional Developer.
+
+If you have any feedback on the challenge, we would [love to hear it](https://docs.google.com/forms/d/e/1FAIpQLSexvkS0b-0TjYPlDpAao7r40eyGsF3jb75n-XDMXeyGN6PMGw/viewform?usp=sf_link).

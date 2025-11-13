@@ -1,0 +1,46 @@
+{
+  "name": "react-client",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@stripe/react-stripe-js": "^3.7.0",
+    "@stripe/stripe-js": "^7.5.0",
+    "@types/jest": "^29.5.10",
+    "@types/node": "^20.10.1",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "axios": "^1.10.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router": "^7.7.0",
+    "sass": "^1.53.0",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.39.1",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "prestart": "npm run build",
+    "start": "vite",
+    "build": "npx tsc && vite build",
+    "preview": "vite preview",
+    "format": "prettier \"src/**/*.{js, html}\" --write"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "proxy": "http://localhost:4242",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.6.0",
+    "prettier": "^3.6.2",
+    "vite": "^7.1.3"
+  }
+}
